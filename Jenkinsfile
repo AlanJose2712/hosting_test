@@ -52,7 +52,7 @@ pipeline {
         steps {
             withCredentials([usernamePassword(credentialsId: 'github', usernameVariable: 'GIT_USER', passwordVariable: 'GITHUB_TOKEN')]) {
                 sh '''
-                    git config user.email "alanjosep2929@gmail.com"
+                    git config user.email "alanjosep4949@gmail.com"
                     git config user.name "${GIT_USER_NAME}"
                     
                     sed -i "s|image: .*|image: alanjose2929/static-website:${BUILD_NUMBER}|g" k8s/deployment.yml
